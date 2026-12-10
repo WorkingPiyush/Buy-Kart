@@ -1,3 +1,4 @@
+import SideBar from './components/SideBar'
 import './App.css'
 
 function App() {
@@ -5,8 +6,8 @@ function App() {
 
   return (
     <>
-      <div className='text-center bg-black text-white h-screen'>
-        Hello to my first TS Project .
+      <div >
+        <SideBar />
       </div>
     </>
   )
